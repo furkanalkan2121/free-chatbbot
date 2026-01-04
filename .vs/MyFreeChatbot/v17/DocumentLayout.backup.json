@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\MyFreeChatbot\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{51039D89-10A6-4737-A3EC-3E1C7D03B33C}|MyFreeChatbot\\MyFreeChatbot.csproj|c:\\users\\user\\source\\repos\\myfreechatbot\\myfreechatbot\\geminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51039D89-10A6-4737-A3EC-3E1C7D03B33C}|MyFreeChatbot\\MyFreeChatbot.csproj|solutionrelative:myfreechatbot\\geminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51039D89-10A6-4737-A3EC-3E1C7D03B33C}|MyFreeChatbot\\MyFreeChatbot.csproj|c:\\users\\user\\source\\repos\\myfreechatbot\\myfreechatbot\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{51039D89-10A6-4737-A3EC-3E1C7D03B33C}|MyFreeChatbot\\MyFreeChatbot.csproj|solutionrelative:myfreechatbot\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51039D89-10A6-4737-A3EC-3E1C7D03B33C}|MyFreeChatbot\\MyFreeChatbot.csproj|c:\\users\\user\\source\\repos\\myfreechatbot\\myfreechatbot\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51039D89-10A6-4737-A3EC-3E1C7D03B33C}|MyFreeChatbot\\MyFreeChatbot.csproj|solutionrelative:myfreechatbot\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GeminiService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\MyFreeChatbot\\MyFreeChatbot\\GeminiService.cs",
+              "RelativeDocumentMoniker": "MyFreeChatbot\\GeminiService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\MyFreeChatbot\\MyFreeChatbot\\GeminiService.cs*",
+              "RelativeToolTip": "MyFreeChatbot\\GeminiService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T20:38:43.164Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\MyFreeChatbot\\MyFreeChatbot\\Form1.cs",
+              "RelativeDocumentMoniker": "MyFreeChatbot\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\MyFreeChatbot\\MyFreeChatbot\\Form1.cs",
+              "RelativeToolTip": "MyFreeChatbot\\Form1.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAIA6wGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T20:37:10.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\MyFreeChatbot\\MyFreeChatbot\\Form1.cs",
+              "RelativeDocumentMoniker": "MyFreeChatbot\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\MyFreeChatbot\\MyFreeChatbot\\Form1.cs [Design]",
+              "RelativeToolTip": "MyFreeChatbot\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T20:36:24.8Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
